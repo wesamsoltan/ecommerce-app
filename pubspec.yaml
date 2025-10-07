@@ -32,13 +32,13 @@ flutter:
     - assets/images/
     - assets/icons/
     - assets/svg_images/
-
-
-
   fonts:
-     - family: Poppins
-       fonts:
-         - asset: assets/fonts/Poppins-.ttf
+    - family: Poppins
+      fonts:
+        - asset: assets/fonts/Poppins-.ttf
 
-
-
+dependency_overrides:
+  characters: ^1.4.1
+  material_color_utilities: ^0.13.0
+  meta: ^1.17.0
+  test_api: ^0.7.7
